@@ -1,43 +1,55 @@
 Job Application Tracker
 
-About the Project
-
-Job Application Tracker is a beginner-friendly Java console application that helps users manage and track their job applications.
+A Java-based desktop application to manage and track job applications easily.
 
 Features
 
-- Add multiple job applications
-- Store company names and job roles
-- Track application status
+- Add new job applications
+- View all applications
 - Search applications by company name
 - Update application status
-- Delete applications
-- Validate application status
+- Delete applications with confirmation
+- Prevent duplicate company entries
+- Application status summary
+- Save application details to a file
+- Load saved data when the application starts
 
 Technologies Used
 
 - Java
+- Java Swing
 - ArrayList
-- Scanner
-- VS Code
+- File Handling
+- Visual Studio Code
 
-Allowed Application Status
+Application Status
 
 - Applied
 - Interview
 - Rejected
+- Selected
+
+Project Files
+
+- "Main.java" – Console-based application
+- "TrackerGUI.java" – Graphical user interface
+- "applications.txt" – Stores application data
 
 How to Run
 
 1. Install Java JDK.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
-4. Run "Main.java".
+2. Open the project folder in VS Code.
+3. Run "Main.java" for the console version.
+4. Run "TrackerGUI.java" for the GUI version.
 
 Learning Outcomes
 
-This project helped me practice Java fundamentals, ArrayLists, loops, conditional statements, user input, searching, updating and deleting data.
+- Java programming fundamentals
+- Object-oriented programming basics
+- CRUD operations
+- Java Swing GUI development
+- File handling and data persistence
 
 Author
 
-Java Beginner Project
+Created as a beginner Java project to practice programming and application development.
